@@ -44,4 +44,4 @@ Figma tasarımı ile kodlanan sayfa bölüm bölüm yan yana verilmiştir.
 
 ![Deneme 1](görsel_2026-12-13_170911955.png)
 ![Deneme 2](görsel.png)
-![Deneme 3] (figma.png)
+![Deneme 3](figma.png)
