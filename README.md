@@ -4,11 +4,11 @@ Bursa Cumalıkızık'ta, 700 yıllık Osmanlı köyünde restore edilmiş beş o
 
 Konukevinin sahipleri Fatma ve Osman Erdem'dir. Misafirlerin yarısından fazlası yabancı turist olduğu için tasarımda az yazı, çok görsel ve simge kullanıldı; sayfa Türkçe ve İngilizce okunabilir.
 
-## Tasarım (Figma)
+## Figma
 
-Takımın ortak Figma dosyası:
+Anasayfanın Figma dosyası:
 
-**[Cumalıkızık Konukevi · Figma](https://www.figma.com/design/NlyEkGZM5OPY7JqUb54cK5/Cumal%C4%B1k%C4%B1z%C4%B1k-Konukevi?node-id=0-1&t=LIss8VTgoUDXp9CH-1)**
+**[Cumalıkızık Konukevi Anasayfa · Figma](https://www.figma.com/design/NlyEkGZM5OPY7JqUb54cK5/Cumal%C4%B1k%C4%B1z%C4%B1k-Konukevi?node-id=0-1&t=LIss8VTgoUDXp9CH-1)**
 
 ### Stil rehberi
 
@@ -39,24 +39,3 @@ Takımın ortak Figma dosyası:
 8. İçerik + yan sütun: köy rehberi makaleleri, hızlı bilgi ve konum
 9. Misafir yorumları
 10. İletişim ve alt bilgi
-
-## Tasarım ve sayfa karşılaştırması
-
-Ekran görüntülerini `docs/` klasörüne ekleyin ve dosya adlarını aşağıdakilerle eşleştirin.
-
-| Figma tasarımı | Yapılan sayfa |
-| --- | --- |
-| ![Figma tasarımı](docs/figma-ana-sayfa.png) | ![Yapılan sayfa](docs/sayfa-ana-sayfa.png) |
-
-
-## Çalıştırma
-
-Ek kurulum gerekmez. `index.html` dosyasını tarayıcıda açmanız yeterlidir. Yazı tipleri Google Fonts üzerinden yüklendiği için internet bağlantısı gerekir.
-
-## Takım
-
-| Rol | Üye |
-| --- | --- |
-| Tasarımcı | _(ad soyad)_ |
-| Kodcu | _(ad soyad)_ |
-| _(diğer roller)_ | _(ad soyad)_ |
