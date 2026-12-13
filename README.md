@@ -48,9 +48,6 @@ Ekran görüntülerini `docs/` klasörüne ekleyin ve dosya adlarını aşağıd
 | --- | --- |
 | ![Figma tasarımı](docs/figma-ana-sayfa.png) | ![Yapılan sayfa](docs/sayfa-ana-sayfa.png) |
 
-## Canlı site
-
-Canlı adres: _(GitHub Pages adresini buraya yazın)_
 
 ## Çalıştırma
 
