@@ -1,6 +1,6 @@
 # Cumalıkızık Konukevi
 
-Bursa Cumalıkızık'ta, 700 yıllık Osmanlı köyünde restore edilmiş beş odalı butik konukevi için hazırlanmış müşteri sitesi (ana sayfa tasarımı ve kodu).
+Bursa Cumalıkızık'ta, 700 yıllık Osmanlı köyünde restore edilmiş beş odalı butik konukevi için hazırlanmış müşteri sitesi.
 
 Konukevinin sahipleri Fatma ve Osman Erdem'dir. Misafirlerin yarısından fazlası yabancı turist olduğu için tasarımda az yazı, çok görsel ve simge kullanıldı; sayfa Türkçe ve İngilizce okunabilir.
 
