@@ -39,3 +39,8 @@ Anasayfanın Figma dosyası:
 8. İçerik + yan sütun: köy rehberi makaleleri, hızlı bilgi ve konum
 9. Misafir yorumları
 10. İletişim ve alt bilgi
+
+
+
+![Deneme 1](görsel_2026-12-13_170911955.png)
+![Deneme 2](Ekran görüntüsü 2026-12-13 170548.png)
