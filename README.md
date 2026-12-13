@@ -25,6 +25,30 @@ Konukevinin sahipleri Fatma ve Osman Erdem'dir. Misafirlerin yarısından fazlas
 | Playfair Display | Ana başlıklar ve bölüm başlıkları |
 | DM Sans | Normal metin, menü ve butonlar |
 
+### Zorluk: kimler zorlanabilir, tasarım ne yapıyor?
+
+| Kullanıcı | Olası zorluk | Tasarımdaki çözüm |
+| --- | --- | --- |
+| Renk körlüğü olan kullanıcı | Renkle verilen bilgiyi ayırt edememe | Hiçbir bilgi yalnızca renkle verilmez. Her simgenin yanında metin vardır (örneğin "2 kişi", "Kahvaltı dahil"). Metin ve zemin arasında yüksek kontrast kullanılır. |
+| Büyük yazı isteyen kullanıcı | Küçük yazıyı okuyamama | Yazı boyutları `rem` ve `clamp()` ile tanımlıdır, tarayıcıda yazı büyütüldüğünde düzen bozulmaz. Gövde metni 16 px ve üzeridir. |
+| Yaşlı kullanıcı | Karmaşık menü, küçük butonlar, hızlı hareket | Menü beş net öğeden oluşur. Butonlar ve form alanları geniş dokunma alanına sahiptir. Sistem "hareketi azalt" ayarındaki kullanıcılar için animasyonlar kapatılır. Klavye ile gezinirken odak çerçevesi görünür. |
+| Yabancı turist | Türkçe bilmeme | Sayfa Türkçe ve İngilizce okunabilir. Anlatım simgeler ve görsellerle desteklenir. |
+
+## Erişilebilirlik raporu
+
+Müşteri sitesi Chrome Lighthouse (F12 → Lighthouse → Accessibility) ile tarandı.
+
+| | Puan |
+| --- | --- |
+| Düzeltmeden önce | **73 / 100** |
+| Düzelttikten sonra | **90 / 100** |
+
+### Düzeltilen 3 sorun
+
+1. **Açık zeminde bronz renkli yazıların kontrastı düşüktü.** Bölüm üst başlıkları ve makale etiketleri `#B58B55` renginde, `#F7F5EF` zeminde yaklaşık 2,8:1 kontrasta sahipti (en az 4,5:1 gerekir). Bu yazılarda paletten türetilen `--vurgu-koyu` kullanıldı, kontrast yaklaşık 6:1'e çıktı.
+2. **İkincil açıklama metninin gri tonu yeterince koyu değildi.** `#777B73` rengi açık zeminde yaklaşık 4:1 kontrastla sınırın altında kalıyordu. Bu renk yerine `--metin` ve `--acik` karışımı olan `--metin-soluk` kullanıldı, kontrast yaklaşık 6:1 oldu.
+3. **Koyu yeşil zeminde küçük bronz yazılar ve soluk ipucu metni zor okunuyordu.** Hero ve koyu bölümlerdeki üst başlıklar açık bronz tona (`--vurgu-acik`) taşındı, "Kaydır" ipucunun opaklığı artırıldı.
+
 ## Sayfa bölümleri
 
 1. Üst bant: logo, menü, TR/EN geçişi, rezervasyon butonu
